@@ -1,0 +1,31 @@
+# Maven
+target/
+!target/klx-example-1.0.0.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Logs
+*.log
+
+# Documentation
+README.md
+
+# Docker
+Dockerfile*
+.dockerignore
